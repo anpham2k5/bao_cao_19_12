@@ -13,5 +13,11 @@
 #### Nhận xét
 - Cảm biến lúc kẹp do giới hạn góc servo là 100, cảm biến chưa kịp lên ngưỡng mình đặt, nhưng vẫn đủ để gắp trứng.
 ### 2. Video thực tế
-https://github.com/user-attachments/assets/6301a7d8-9e2d-40ac-99b1-ff48087c8ef9
+
 ### 3. Vật liệu thay thế lớp tiếp xúc
+#### Hình ảnh vật liệu
+<p align="center">
+  <img src="image/vat_lieu.jpg"/>
+</p>
+
+#### Nhận xét
