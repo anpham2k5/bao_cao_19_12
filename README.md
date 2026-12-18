@@ -21,3 +21,4 @@ https://github.com/user-attachments/assets/14963cb8-1aa6-409b-b54c-faf840b13441
 </p>
 
 #### Nhận xét
+- Vật liệu trơn, không có độ nhám để có thể giữ được vật khi kẹp.
